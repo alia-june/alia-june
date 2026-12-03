@@ -1,16 +1,12 @@
-## Hi there 👋
+<p align="center"><a href="https://alia-june.github.io/profile.html"><img src="assets/banner.svg" alt="Alia June | Field Notes. Open the illustrated website profile." width="904"></a></p>
 
-<!--
-**alia-june/alia-june** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/alia-june/ethical-and-intellectual-theory"><img src="assets/theory.svg" alt="" width="420"><br><strong>Theory &amp; ethics</strong></a></td>
+    <td align="center"><a href="https://github.com/alia-june/Lunar-Flower"><img src="assets/lunar-flower.svg" alt="" width="420"><br><strong>Lunar Flower</strong></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/alia-june/xOSG-Orchestration"><img src="assets/orchestration.svg" alt="" width="420"><br><strong>xOSG Orchestration</strong></a></td>
+    <td align="center"><a href="https://github.com/alia-june/ready-made-tools"><img src="assets/ready-made-tools.svg" alt="" width="420"><br><strong>Ready-Made Tools</strong></a></td>
+  </tr>
+</table>

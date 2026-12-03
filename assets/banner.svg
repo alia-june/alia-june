@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 904 216">
+<title>Alia June | Field Notes</title>
+<defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#30493d" opacity=".22"/></pattern></defs>
+<rect width="904" height="216" rx="5" fill="#e4e6d7"/>
+<rect x="1" y="1" width="902" height="214" rx="5" fill="url(#grid)"/>
+<g fill="none" stroke="#30493d" stroke-width="1.3"><path d="M34 49V26h23M870 167v23h-23" opacity=".6"/><g transform="translate(739 108)"><circle r="79"/><circle r="62"/><ellipse rx="43" ry="84" transform="rotate(-38)"/><circle cx="39" cy="-45" r="5" fill="#c7a990"/><path d="M-99 0H99M0-97V97" stroke-dasharray="2 6"/><circle r="11" fill="#30493d"/></g></g>
+<text x="52" y="76" font-family="monospace" font-weight="700" font-size="21" letter-spacing="4" fill="#30493d">FIELD NOTES</text>
+<text x="49" y="151" font-family="Georgia, serif" font-weight="400" font-size="74" letter-spacing="-2" fill="#30493d">Alia June</text>
+</svg>
