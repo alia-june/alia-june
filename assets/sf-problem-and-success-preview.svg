@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="790" viewBox="0 0 1320 790" role="img" aria-labelledby="title description">
+<title id="title">The report passed. Should we proceed?</title>
+<desc id="description">An SF API Application preview. A current record and a restored older record can give the same visible report. The method succeeds in the bounded case by verifying the local result, retaining both compatible histories, and withholding permission to act. More copies do not help; new distinguishing evidence and separate authorization are required.</desc>
+<defs>
+  <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1" fill="#526d62" opacity=".17"/></pattern>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L8 5 1 9" fill="none" stroke="#526d62" stroke-width="1.5"/></marker>
+</defs>
+<rect x="0" y="0" width="1320" height="790" rx="0" fill="#e7ebe3" stroke="none" />
+<rect x="0" y="0" width="1320" height="790" rx="0" fill="url(#grid)" stroke="none" />
+<rect x="24" y="24" width="1272" height="742" rx="7" fill="none" stroke="#a5b7ac" />
+<path d="M42 63V42H64 M1278 728V748H1256" fill="none" stroke="#789084" stroke-width="1.5" />
+<text x="54" y="65" fill="#425b51" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1.1">FIELD NOTES  /  SF API APPLICATION  /  P03 RESEARCH PREVIEW</text>
+<text x="49" y="130" fill="#22352e" font-family="Georgia, serif" font-size="52" font-weight="normal" letter-spacing="-1.2">The report passed. Should we proceed?</text>
+<text x="54" y="166" fill="#425b51" font-family="sans-serif" font-size="21" font-weight="normal" >A system can report success without giving us enough evidence to act.</text>
+<path d="M54 187H1266" fill="none" stroke="#a5b7ac" stroke-width="1.5" />
+<text x="54" y="223" fill="#425b51" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1.1">01</text>
+<text x="95" y="223" fill="#22352e" font-family="sans-serif" font-size="23" font-weight="bold" >The problem: a plausible record is not necessarily the current one</text>
+<rect x="54" y="243" width="311" height="105" rx="6" fill="#dce7da" stroke="#526d62" stroke-width="1.4"/>
+<text x="73" y="269" fill="#425b51" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.1">HISTORY A</text>
+<text x="73" y="299" fill="#22352e" font-family="sans-serif" font-size="23" font-weight="bold" >Current record</text>
+<text x="73" y="327" fill="#2d423b" font-family="sans-serif" font-size="16" font-weight="normal" >The expected state is still present.</text>
+<rect x="54" y="366" width="311" height="105" rx="6" fill="#e8e2da" stroke="#526d62" stroke-width="1.4"/>
+<text x="73" y="392" fill="#425b51" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.1">HISTORY B</text>
+<text x="73" y="422" fill="#22352e" font-family="sans-serif" font-size="23" font-weight="bold" >Restored older record</text>
+<text x="73" y="450" fill="#2d423b" font-family="sans-serif" font-size="16" font-weight="normal" >An earlier state gives the same view.</text>
+<path d="M377 296H415V357 M377 418H415V357" fill="none" stroke="#526d62" stroke-width="1.8" />
+<path d="M415 357H459" fill="none" stroke="#526d62" stroke-width="1.9" marker-end="url(#arrow)"/>
+<rect x="471" y="302" width="333" height="112" rx="6" fill="#d8e6e0" stroke="#526d62" stroke-width="1.4"/>
+<text x="490" y="328" fill="#425b51" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.1">SAME OBSERVATION</text>
+<text x="490" y="358" fill="#22352e" font-family="sans-serif" font-size="23" font-weight="bold" >“Checkpoint verified”</text>
+<text x="490" y="386" fill="#2d423b" font-family="sans-serif" font-size="16" font-weight="normal" >Illustrative report, not tool output.</text>
+<path d="M816 357H895" fill="none" stroke="#526d62" stroke-width="1.9" marker-end="url(#arrow)"/>
+<rect x="907" y="302" width="359" height="112" rx="6" fill="#e9e5dc" stroke="#526d62" stroke-width="1.4"/>
+<text x="926" y="328" fill="#425b51" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.1">WHAT IS STILL UNKNOWN?</text>
+<text x="926" y="358" fill="#22352e" font-family="sans-serif" font-size="23" font-weight="bold" >Which history occurred?</text>
+<text x="926" y="386" fill="#2d423b" font-family="sans-serif" font-size="16" font-weight="normal" >A passing report cannot choose.</text>
+<path d="M54 493H1266" fill="none" stroke="#a5b7ac" stroke-width="1.5" />
+<text x="54" y="531" fill="#425b51" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1.1">02</text>
+<text x="95" y="531" fill="#22352e" font-family="sans-serif" font-size="23" font-weight="bold" >Why we succeed: we stop at what the evidence supports</text>
+<rect x="54" y="552" width="379" height="131" rx="6" fill="#e1e9dd" stroke="#526d62" stroke-width="1.4"/>
+<text x="73" y="578" fill="#425b51" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.1">01  /  VERIFY</text>
+<text x="73" y="608" fill="#22352e" font-family="sans-serif" font-size="23" font-weight="bold" >Keep the local result</text>
+<text x="73" y="636" fill="#2d423b" font-family="sans-serif" font-size="16" font-weight="normal" >The R21 report records 37 of 37 checks</text>
+<text x="73" y="658" fill="#2d423b" font-family="sans-serif" font-size="16" font-weight="normal" >passed within its fixed catalog.</text>
+<rect x="470" y="552" width="379" height="131" rx="6" fill="#dce8e1" stroke="#526d62" stroke-width="1.4"/>
+<text x="489" y="578" fill="#425b51" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.1">02  /  PRESERVE</text>
+<text x="489" y="608" fill="#22352e" font-family="sans-serif" font-size="23" font-weight="bold" >Keep both histories</text>
+<text x="489" y="636" fill="#2d423b" font-family="sans-serif" font-size="16" font-weight="normal" >A second copy of the same evidence</text>
+<text x="489" y="658" fill="#2d423b" font-family="sans-serif" font-size="16" font-weight="normal" >does not eliminate either possibility.</text>
+<rect x="886" y="552" width="380" height="131" rx="6" fill="#e6e5da" stroke="#526d62" stroke-width="1.4"/>
+<text x="905" y="578" fill="#425b51" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.1">03  /  WITHHOLD</text>
+<text x="905" y="608" fill="#22352e" font-family="sans-serif" font-size="23" font-weight="bold" >Do not proceed</text>
+<text x="905" y="636" fill="#2d423b" font-family="sans-serif" font-size="16" font-weight="normal" >Ask for evidence that can tell the histories</text>
+<text x="905" y="658" fill="#2d423b" font-family="sans-serif" font-size="16" font-weight="normal" >apart. Require separate authority to act.</text>
+<rect x="54" y="702" width="1212" height="39" rx="3" fill="#d7e1d8" stroke="none" />
+<text x="71" y="728" fill="#22352e" font-family="sans-serif" font-size="18" font-weight="bold" >Success is a justified HOLD, not proof that we caught a rollback.</text>
+<text x="1248" y="728" fill="#425b51" font-family="sans-serif" font-size="13" font-weight="normal" text-anchor="end">Finite model · Not a production guarantee</text>
+</svg>
