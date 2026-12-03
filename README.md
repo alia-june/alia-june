@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td align="center"><a href="https://github.com/alia-june/ethical-and-intellectual-theory"><img src="assets/theory.svg" alt="" width="420"><br><strong>Theory &amp; ethics</strong></a></td>
-    <td align="center"><a href="https://github.com/alia-june/Lunar-Flower"><img src="assets/lunar-flower.svg" alt="" width="420"><br><strong>Lunar Flower</strong></a></td>
+    <td align="center"><a href="https://github.com/alia-june/xOSG-prototype"><img src="assets/xosg-prototype.svg" alt="" width="420"><br><strong>xOSG Prototype</strong></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/alia-june/xOSG-Orchestration"><img src="assets/orchestration.svg" alt="" width="420"><br><strong>xOSG Orchestration</strong></a></td>
