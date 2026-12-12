@@ -18,3 +18,15 @@
 [![One report, two histories. The SF model retains both plausible histories and separates evidence from permission.](assets/sf-one-report-two-histories.svg)](assets/sf-one-report-two-histories.svg)
 
 [P03: Observational Ambiguity](https://github.com/alia-june/ready-made-tools/tree/main/sf-api-application/observational-ambiguity) · Research preview
+
+## What survives a change?
+
+These two collections ask what must survive when something changes form: a recovered file, a reconstruction of an image, or a reading of an authored work.
+
+Start here for the theory and architecture: what evidence supports, how a design becomes inspectable, and what must survive a transformation.
+
+1. **[One report, two histories](https://github.com/alia-june/ready-made-tools/tree/main/sf-api-application/observational-ambiguity).** Two different histories can yield the same report. The synthetic example shows why a matching report need not settle what happened.
+2. **[One artifact, checked against its source](https://github.com/alia-june/ready-made-tools/tree/main/workspace-evidence-tools/verified-byte-assembly).** Check whether supplied chunks reconstruct the expected bytes. A match does not establish who collected the chunks or whether the capture was complete.
+3. **[One work, two readings](https://github.com/dastardlyrat/textual-study-kit/tree/main/published-fingerprints/twin-suns).** Twin Suns can be studied as a complete hybrid manuscript or as a provisional literary selection. Both profiles refer to the same source edition and have separate limits and rights.
+
+[Research map](https://alia-june.github.io/research.html#coverage) · [Machine index](https://alia-june.github.io/machine.html) · [Tool-Up](https://github.com/alia-june/tool-up) · [Across to Field Station](https://github.com/dastardlyrat)
