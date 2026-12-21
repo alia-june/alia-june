@@ -4,11 +4,13 @@
 
 **Progressive divestment from generative dependency** — a proposed methodology for using AI to construct durable, independently verifiable computational capability.
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-1.png"><img src="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-1.png" alt="Build capability, not dependency: examine, construct, preserve and repeat." width="280"></a>
-  <a href="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-2.png"><img src="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-2.png" alt="Decision process: prefer existing software, conventional construction and established rules; use bounded AI assistance only for gaps." width="280"></a>
-  <a href="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-3.png"><img src="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-3.png" alt="Governance, not dependency: human authority, AI-assisted governance, computation and independent verification remain distinct." width="280"></a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-1.png"><img src="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-1.png" alt="Build capability, not dependency: examine, construct, preserve and repeat." width="240"></a></td>
+    <td align="center" width="33%"><a href="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-2.png"><img src="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-2.png" alt="Decision process: prefer existing software, conventional construction and established rules; use bounded AI assistance only for gaps." width="240"></a></td>
+    <td align="center" width="33%"><a href="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-3.png"><img src="https://raw.githubusercontent.com/alia-june/alia-june.github.io/970e4af4d664caf317240ae7bfa83d4b8f744fee/assets/generative-divestment/Generative-Divestment-3.png" alt="Governance, not dependency: human authority, AI-assisted governance, computation and independent verification remain distinct." width="240"></a></td>
+  </tr>
+</table>
 
 *Never regenerate what can be reliably computed.* Select any panel to view it at full size, or [read the accessible method on the website](https://alia-june.github.io/#progressive-generative-divestment).
 
