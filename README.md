@@ -1,3 +1,5 @@
+# Field Notes: Research Theory and Computational Instrumentation
+
 <p align="center"><a href="https://alia-june.github.io/profile.html"><img src="assets/banner.svg" alt="Alia June | Field Notes. Open the illustrated website profile." width="904"></a></p>
 
 ## Build capability, not dependency
