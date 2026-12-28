@@ -18,6 +18,28 @@
 
 Michael Stuart (m.A.R.S.) — research direction; AI-assisted editorial synthesis. Proposed research methodology, not production qualification.
 
+## Support ReShade authors who work without AI
+
+When you build a ReShade preset, please try shaders made without AI first. I care about who wrote the code and who directed the work. Choosing which approach to take, what to test and what to change next is as much a part of the craft as writing the shader.
+
+My own shader research at **alia-june** and **dastardlyrat** includes AI assistance. I share these experiments for public use under each project’s terms. Some are limited to evaluation.
+
+Troubleshooting is my real passion. In [Lunar Flower](https://github.com/alia-june/Lunar-Flower/blob/ee3375941b785930ae57eb43b7f0899d28e574fa/Twin-Lanterns/Luminal-Ray-AO/README.md), for instance, can I soften the edge of a lighting correction without softening the shadow underneath it? I change one thing, compare the two images and try to explain the difference. That’s how I’m building my own ad hoc theory of shader design.
+
+[Ways to investigate a shader without AI](https://github.com/alia-june/ethical-and-intellectual-theory/blob/main/outreach/reshade/ALTERNATIVES.md) · *I used AI to help draft this note.*
+
+### Try these TOO…
+
+Here are five projects I’d like you to try. I’m recommending the effects for what you can do with them. I leave it to each author to describe how they made their work.
+
+- [Clarity](https://github.com/BlueSkyDefender/AstrayFX/blob/master/Shaders/Clarity.fx) by Ioxa (my favorite effect) — Try it on a foggy hillside. Can you bring out the bark on the nearest trees while keeping the distant ones soft?
+- [SweetFX](https://github.com/CeeJayDK/SweetFX) by CeeJay.dk — Try LumaSharpen on a weathered stone wall. How much texture can you bring out before a bright rim appears along the roofline?
+- [qUINT](https://github.com/martymcmodding/qUINT) by Marty McFly (Pascal Gilcher) — Try MXAO under a chair or along the bottom of a staircase. Watch where the shadows help objects feel grounded.
+- [Depth3D](https://github.com/BlueSkyDefender/Depth3D) by BlueSkyDefender — With a compatible stereo setup, try SuperDepth3D in a scene with a nearby railing and a distant skyline. Look at the space between them.
+- [Azen](https://github.com/Zenteon/Azen) by Zenteon — Try Pixelize on the same scene. How few details can you leave in the skyline before you lose the shape of a familiar building?
+
+If one stays in your preset, please credit the author and link back to the original project.
+
 <table>
   <tr>
     <td align="center"><a href="https://github.com/alia-june/ethical-and-intellectual-theory"><img src="assets/theory.svg" alt="" width="420"><br><strong>Theory &amp; ethics</strong></a></td>
